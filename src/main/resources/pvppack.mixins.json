@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.pvppack.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["EntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
